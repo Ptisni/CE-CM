@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "CE-CM-Overcooked"
+version = "0.1.0"
+description = "Experiments for capability inference and planning in macro Overcooked."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "dill>=0.3.9,<0.4",
+    "gymnasium>=1.2,<2",
+    "matplotlib>=3.10,<4",
+    "numpy>=2,<3",
+    "pathos>=0.3.3,<0.4",
+    "Pillow>=12,<13",
+    "pygame>=2.6,<3",
+    "scikit-learn>=1.7,<2",
+    "scipy>=1.17,<2",
+    "tqdm>=4.70,<5",
+    "pytest>=8.4,<9",
+    "gym-macro-overcooked",
+    "scienceplots>=2.2.2",
+    "pandas>=3.0.5",
+]
+
+[tool.setuptools]
+# This repository is intentionally released as a runnable research project,
+# not as a downstream library. Scripts are expected to be run from the repo root.
+py-modules = []
+
+[tool.uv.sources]
+# The paper release tag points at the Gymnasium-compatible environment branch.
+gym-macro-overcooked = { git = "https://github.com/Ptisni/gym-macro-overcooked.git", tag = "paper-release" }
+
+[tool.pytest.ini_options]
+python_files = ["test_*.py"]
+pythonpath = ["."]

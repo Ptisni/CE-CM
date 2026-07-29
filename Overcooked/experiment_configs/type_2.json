@@ -1,0 +1,7 @@
+{
+"type": 2,
+"rewardDict": {"chopped": 0.5, "correct delivery": 1, "wrong delivery": -1, "step penalty": -0.1},
+"capabilities": {"1":0, "2":0, "3":0},
+"restricted_actions":["lettuce", "onion","tomato"],
+"gt_capabilities": [1, 0, 0, 0, 1, 1, 1, 1, 1, 1]
+}

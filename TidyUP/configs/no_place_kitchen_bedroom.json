@@ -1,0 +1,5 @@
+{
+    "domain_file": "cleanup_domain_joint_action.pddl",
+    "problem_file": "cleanup_problem_joint_action_empty.pddl",
+    "human_actions": ["global_move", "global_pick","global_wash","place_living_room", "place_bathroom", "place_study"]
+}

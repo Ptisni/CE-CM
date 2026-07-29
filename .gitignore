@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+TidyUP/results/
+TidyUP/plots/
+
+Overcooked/macro_trajectories/
+Overcooked/experiment_results/
+Overcooked/plots/
+Overcooked/precompute/diverse_rollouts/
+Overcooked/precompute/exp_policies/
+Overcooked/precompute/plans/
+Overcooked/precompute/rollouts/
+Overcooked/precompute/trees/

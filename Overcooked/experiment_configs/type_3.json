@@ -1,0 +1,7 @@
+{
+"type": 3,
+"rewardDict": {"chopped": 0.5, "correct delivery": 1, "wrong delivery": -1, "step penalty": -0.1},
+"capabilities": {"4":0, "5":0, "8":0},
+"restricted_actions":["plate","deliver"],
+"gt_capabilities": [1, 1, 1, 1, 0, 0, 1, 1, 0, 1]
+}
