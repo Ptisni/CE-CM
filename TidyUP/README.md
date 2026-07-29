@@ -7,7 +7,7 @@ simulation support.
 
 ## Requirements
 
-- Python 3.9 or newer.
+- Python 3.11.
 - UV for dependency/environment management.
 - Linux for the bundled POPF executable. POPF will not run on any other platform, and you will have to replace it by your own planner executable.
 
@@ -49,6 +49,8 @@ You can also set the `POPF_PATH` environment variable before running scripts.
 The main entry point is `main.py`.
 
 ```bash
+uv python install 3.11
+uv sync
 uv run python main.py --human_config only_wash_dense.json --n_problems 5
 ```
 

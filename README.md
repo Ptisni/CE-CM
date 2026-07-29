@@ -44,6 +44,7 @@ Set up and test:
 
 ```bash
 cd TidyUP
+uv python install 3.11
 uv sync
 uv run python main.py --help
 uv run pytest -q
@@ -71,6 +72,7 @@ Set up and test:
 
 ```bash
 cd Overcooked
+uv python install 3.11
 uv sync
 uv run pytest -q
 ```

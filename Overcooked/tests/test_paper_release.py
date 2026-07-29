@@ -79,6 +79,6 @@ def test_environment_source_documents_external_checkout():
 def test_project_targets_gymnasium_and_modern_python():
     pyproject = Path("pyproject.toml").read_text()
 
-    assert 'requires-python = ">=3.12,<3.14"' in pyproject
+    assert 'requires-python = ">=3.11,<3.12"' in pyproject
     assert '"gymnasium>=1.2,<2"' in pyproject
     assert '"gym==' not in pyproject
