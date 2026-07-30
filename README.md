@@ -1,7 +1,7 @@
 # CE-CM: Partner Capability Estimation for Task-Agnostic Adaptation in Ad-Hoc Teamwork
 
 This repository is an archive of the code used for the
-submission of the paper entitled _Partner Capability Estimation for Task-Agnostic Adaptation in Ad-Hoc Teamwork_, by Peter Tisnikar, Maja Swieczkowska, Benteng Ma, Gerard Canal, and Matteo Leonetti. It contains two independent experiment codebases:
+submission of the paper entitled _Partner Capability Estimation for Task-Agnostic Adaptation in Ad-Hoc Teamwork_, by Peter Tisnikar, Maja Swieczkowska, Benteng Ma, Gerard Canal, and Matteo Leonetti, which is available [here](https://arxiv.org/abs/2607.27177). It contains two independent experiment codebases:
 
 - `TidyUP/`: symbolic capability learning experiments in a PDDL cleanup domain.
 - `Overcooked/`: capability inference and planning experiments in macro-action
@@ -111,4 +111,14 @@ The downloader scripts fetch the public artifacts documented in
 
 ## Citation
 
-TODO
+If you use any of the above in your work, please cite this work as:
+> @article{tisnikar2026partner,<br>
+  title={Partner Capability Estimation for Task-Agnostic Adaptation in Ad-Hoc Teamwork},<br>
+  author={Peter Tisnikar and Maja Swieczkowska and Benteng Ma and Gerard Canal and Matteo Leonetti},<br>
+  year={2026},<br>
+  eprint={2607.27177},<br>
+  archivePrefix={arXiv},<br>
+  primaryClass={cs.AI},<br>
+  url={https://arxiv.org/abs/2607.27177},<br>
+  }
+
